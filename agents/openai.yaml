@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Resource Optimizer"
+  short_description: "Compara tu plan, recursos locales y créditos de API"
+  default_prompt: "Usa $codex-resource-optimizer para comparar las opciones de esta tarea y estimar el coste sin gastar créditos."
